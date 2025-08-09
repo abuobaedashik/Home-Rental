@@ -44,6 +44,7 @@ export default function Navbar() {
             <a onClick={()=>setshowMobileMenu(false)} href="#About" className="rounded-full px-4 py-2 inline-block">About</a>
             <a onClick={()=>setshowMobileMenu(false)} href="#Projects" className="rounded-full px-4 py-2 inline-block">Projects</a>
             <a onClick={()=>setshowMobileMenu(false)} href="#Testimonials" className="rounded-full px-4 py-2 inline-block">Testimonials</a>
+            {/* commit my branch */}
          </ul>
       </div>
     </div>
